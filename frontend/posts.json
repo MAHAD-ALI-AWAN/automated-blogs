@@ -1,5 +1,12 @@
 [
     {
+        "title": "Cryptography Incident Review Group",
+        "file": "cryptography_incident_review_group.md",
+        "category": "General News",
+        "is_hot": true,
+        "date": "2026-11-29 05:25"
+    },
+    {
         "title": "Show HN: I made a tiny live replica of SFO",
         "file": "show_hn__i_made_a_tiny_live_replica_of_sfo.md",
         "category": "General News",

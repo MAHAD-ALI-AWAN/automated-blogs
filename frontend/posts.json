@@ -1,5 +1,12 @@
 [
     {
+        "title": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes (Peter Hall/Scientific American)",
+        "file": "anthropic_s_breakthrough_involves_an_algorithm_tha.md",
+        "category": "World Affairs",
+        "is_hot": true,
+        "date": "2026-12-01 05:30"
+    },
+    {
         "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
         "file": "openai_counter_sues_apple_over_alleged_theft_of_tr.md",
         "category": "General News",

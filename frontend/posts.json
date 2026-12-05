@@ -1,5 +1,12 @@
 [
     {
+        "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
+        "file": "security_reviews_find_anthropic_and_openai_models_.md",
+        "category": "General News",
+        "is_hot": true,
+        "date": "2026-12-05 03:20"
+    },
+    {
         "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
         "file": "hackers_target_acronis_backup_plugin_for_cpanel_an.md",
         "category": "General News",

@@ -1,5 +1,12 @@
 [
     {
+        "title": "OpenAI: Dynamic Weird Machine Programming",
+        "file": "openai__dynamic_weird_machine_programming.md",
+        "category": "General News",
+        "is_hot": true,
+        "date": "2026-12-16 15:47"
+    },
+    {
         "title": "Understanding the limits of Python function inspection",
         "file": "understanding_the_limits_of_python_function_inspec.md",
         "category": "General News",

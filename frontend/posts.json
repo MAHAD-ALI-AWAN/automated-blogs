@@ -1,5 +1,12 @@
 [
     {
+        "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+        "file": "gitlab_patches_critical_exiftool_flaw_that_could_e.md",
+        "category": "General News",
+        "is_hot": true,
+        "date": "2026-12-21 00:10"
+    },
+    {
         "title": "Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)",
         "file": "analysis__china_s_inner_mongolia_has__34gw_of_comm.md",
         "category": "General News",

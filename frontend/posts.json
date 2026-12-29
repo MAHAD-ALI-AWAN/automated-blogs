@@ -1,5 +1,12 @@
 [
     {
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "file": "adminer_fixes_critical_pre_auth_rce_flaw__but_offi.md",
+        "category": "General News",
+        "is_hot": true,
+        "date": "2026-12-29 05:48"
+    },
+    {
         "title": "I\u2019m ready to hand my inbox over to AI",
         "file": "i_m_ready_to_hand_my_inbox_over_to_ai.md",
         "category": "General News",

@@ -1,5 +1,12 @@
 [
     {
+        "title": "A Defensive Framework to Mitigate Agentic Attacks",
+        "file": "a_defensive_framework_to_mitigate_agentic_attacks.md",
+        "category": "General News",
+        "is_hot": true,
+        "date": "2026-12-29 14:30"
+    },
+    {
         "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
         "file": "adminer_fixes_critical_pre_auth_rce_flaw__but_offi.md",
         "category": "General News",

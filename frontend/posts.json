@@ -1,5 +1,12 @@
 [
     {
+        "title": "Why I love Julia",
+        "file": "why_i_love_julia.md",
+        "category": "General News",
+        "is_hot": true,
+        "date": "2026-12-31 07:40"
+    },
+    {
         "title": "China warns of global economic chaos over US chip law",
         "file": "china_warns_of_global_economic_chaos_over_us_chip_.md",
         "category": "General News",
